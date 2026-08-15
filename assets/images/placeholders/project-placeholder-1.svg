@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Placeholder project image: penstock pipeline">
+  <rect width="400" height="300" fill="#e9edf3"/>
+  <polygon points="0,220 140,120 400,220 400,300 0,300" fill="#dbe3ee"/>
+  <path d="M40 200 L160 120 L340 200" fill="none" stroke="#2e5e8c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="40" cy="200" r="9" fill="#0b2340"/>
+  <circle cx="340" cy="200" r="9" fill="#0b2340"/>
+  <rect x="0" y="270" width="400" height="30" fill="#c7d1e0"/>
+</svg>

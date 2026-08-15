@@ -1,0 +1,11 @@
+---
+applications:
+  - name: sri-constructions-website
+    memory: 64M
+    disk_quota: 256M
+    instances: 1
+    buildpacks:
+      - staticfile_buildpack
+    path: .
+    env:
+      FORCE_HTTPS: true

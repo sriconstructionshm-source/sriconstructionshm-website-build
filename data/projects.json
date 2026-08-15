@@ -1,0 +1,86 @@
+[
+  {
+    "id": "radial-gate-erection-hp",
+    "title": "Radial Gate Fabrication & Erection",
+    "category": "hydro-mechanical",
+    "categoryLabel": "Hydro-Mechanical",
+    "client": "XYZ Hydro Power Ltd.",
+    "location": "Himachal Pradesh, India",
+    "year": "2023",
+    "image": "/assets/images/placeholders/project-placeholder-2.svg",
+    "excerpt": "Fabrication and site erection of radial spillway gates and hoist mechanisms for a run-of-river hydropower station.",
+    "description": "Complete fabrication, transport coordination, and site erection of radial spillway gates, embedded guide rails, and hoist mechanisms for a run-of-river hydropower station. Scope included welding, dimensional QA/QC, alignment checks, and pre-commissioning support in coordination with the client's engineering team."
+  },
+  {
+    "id": "trash-rack-intake-uk",
+    "title": "Trash Rack & Intake Structure Works",
+    "category": "hydro-mechanical",
+    "categoryLabel": "Hydro-Mechanical",
+    "client": "ABC Infra Developers",
+    "location": "Uttarakhand, India",
+    "year": "2022",
+    "image": "/assets/images/placeholders/project-placeholder-4.svg",
+    "excerpt": "Design coordination, fabrication, and installation of trash racks and intake structure hydro-mechanical components.",
+    "description": "Design coordination, shop fabrication, and site installation of trash racks and associated intake structure hydro-mechanical components for a small hydro project, including stop-log guides and embedded parts."
+  },
+  {
+    "id": "penstock-erection-arunachal",
+    "title": "Penstock Fabrication & Erection",
+    "category": "psp",
+    "categoryLabel": "Penstock / PSP",
+    "client": "Hydro Power Developer",
+    "location": "Arunachal Pradesh, India",
+    "year": "2023",
+    "image": "/assets/images/placeholders/project-placeholder-1.svg",
+    "excerpt": "Shop fabrication, field welding, and erection of a high-pressure penstock pipeline with full NDT coordination.",
+    "description": "Shop fabrication, alignment, and field welding of a high-pressure penstock pipeline, including support saddle and anchor block installation, hydro-testing support, and coordinated NDT (RT/UT) documentation for weld quality assurance."
+  },
+  {
+    "id": "psp-package-himachal",
+    "title": "Pipe Support Package (PSP) Installation",
+    "category": "psp",
+    "categoryLabel": "Penstock / PSP",
+    "client": "Infrastructure EPC Contractor",
+    "location": "Himachal Pradesh, India",
+    "year": "2021",
+    "image": "/assets/images/placeholders/project-placeholder-3.svg",
+    "excerpt": "Fabrication and erection of pipe support package structures along a hydropower pressure pipeline route.",
+    "description": "Fabrication and erection of pipe support package (PSP) structures along a hydropower pressure pipeline route, including saddle supports, expansion joint coordination, and site welding quality control."
+  },
+  {
+    "id": "design-review-supervision-project",
+    "title": "Design Review & Site Supervision",
+    "category": "consulting",
+    "categoryLabel": "Consulting",
+    "client": "Hydro Power Project Owner",
+    "location": "Uttarakhand, India",
+    "year": "2022",
+    "image": "/assets/images/placeholders/project-placeholder-4.svg",
+    "excerpt": "Technical design review and on-site supervision consulting for hydro-mechanical package execution.",
+    "description": "Provided technical design review, constructability assessment, and on-site supervision consulting throughout hydro-mechanical package execution, coordinating between the client's engineering team and the fabrication/erection contractor."
+  },
+  {
+    "id": "qa-qc-consulting-project",
+    "title": "QA/QC Consulting for PSP Works",
+    "category": "consulting",
+    "categoryLabel": "Consulting",
+    "client": "EPC Contractor",
+    "location": "Sikkim, India",
+    "year": "2021",
+    "image": "/assets/images/placeholders/project-placeholder-1.svg",
+    "excerpt": "Quality assurance and quality control consulting support for penstock and pipe support package fabrication.",
+    "description": "Delivered QA/QC consulting support for penstock and pipe support package fabrication, including welding procedure review, NDT coordination, and documentation control to meet project specifications."
+  },
+  {
+    "id": "stop-log-gate-fabrication",
+    "title": "Stop-Log Gate Fabrication",
+    "category": "hydro-mechanical",
+    "categoryLabel": "Hydro-Mechanical",
+    "client": "State Hydro Utility",
+    "location": "Jammu & Kashmir, India",
+    "year": "2020",
+    "image": "/assets/images/placeholders/project-placeholder-2.svg",
+    "excerpt": "Shop fabrication and site installation of stop-log gates and guide frames for spillway maintenance access.",
+    "description": "Shop fabrication and site installation of stop-log gates and guide frames for spillway maintenance access, including dimensional QA/QC and coordination with civil works contractor."
+  }
+]

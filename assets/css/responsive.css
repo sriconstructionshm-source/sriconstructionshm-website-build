@@ -1,0 +1,127 @@
+/* =========================================================
+   Sri Constructions — Responsive breakpoints
+   Mobile-first base lives in base/layout/components.
+   Tablet: 768px+   Desktop: 1024px+
+   ========================================================= */
+
+@media (min-width: 768px) {
+  .grid--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid--3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .clients-strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .hero-inner {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  }
+
+  .split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .footer-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .nav-toggle {
+    display: none;
+  }
+
+  .primary-nav {
+    position: static;
+    inset: auto;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: none;
+    background: transparent;
+    border-top: none;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .primary-nav > ul {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--sricon-space-md);
+  }
+
+  .primary-nav a {
+    padding: 0.4rem 0.1rem;
+    border-bottom: none;
+  }
+
+  .has-dropdown {
+    position: relative;
+  }
+
+  .has-dropdown .dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 220px;
+    background: var(--sricon-color-white);
+    border: 1px solid var(--sricon-color-border);
+    border-radius: var(--sricon-radius);
+    box-shadow: var(--sricon-shadow-lg);
+    padding: 0.5rem;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(6px);
+    transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+  }
+
+  .has-dropdown:hover .dropdown,
+  .has-dropdown:focus-within .dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .has-dropdown .dropdown a {
+    padding: 0.55rem 0.6rem;
+    border-radius: 4px;
+  }
+
+  .has-dropdown .dropdown a:hover {
+    background: var(--sricon-color-light);
+  }
+
+  .grid--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .grid--4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .clients-strip {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .cta-banner {
+    grid-template-columns: minmax(0, 1.2fr) auto;
+    text-align: left;
+    padding: var(--sricon-space-xl);
+  }
+
+  .cta-banner .btn-row {
+    justify-content: flex-end;
+  }
+
+  .footer-inner {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.2fr);
+  }
+}

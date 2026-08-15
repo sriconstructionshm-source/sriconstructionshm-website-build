@@ -1,0 +1,205 @@
+/* =========================================================
+   Sri Constructions — Base styles
+   Palette, reset, typography. Mobile-first.
+   ========================================================= */
+
+:root {
+  /* Palette */
+  --sricon-color-navy: #0b2340;
+  --sricon-color-navy-dark: #071729;
+  --sricon-color-steel: #2e5e8c;
+  --sricon-color-steel-light: #4d7fb0;
+  --sricon-color-safety-orange: #f4831f;
+  --sricon-color-safety-orange-dark: #d96f10;
+  --sricon-color-safety-yellow: #ffc72c;
+  --sricon-color-light: #f5f7fa;
+  --sricon-color-light-2: #e9edf3;
+  --sricon-color-white: #ffffff;
+  --sricon-color-dark-text: #1a1a1a;
+  --sricon-color-muted-text: #556072;
+  --sricon-color-border: #dde3ec;
+  --sricon-color-success: #1e7d3c;
+  --sricon-color-error: #c62828;
+
+  /* Type */
+  --sricon-font-heading: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --sricon-font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  /* Spacing scale */
+  --sricon-space-xs: 0.5rem;
+  --sricon-space-sm: 1rem;
+  --sricon-space-md: 1.5rem;
+  --sricon-space-lg: 2.5rem;
+  --sricon-space-xl: 4rem;
+  --sricon-space-2xl: 6rem;
+
+  /* Layout */
+  --sricon-container-width: 1180px;
+  --sricon-radius: 6px;
+  --sricon-shadow: 0 4px 18px rgba(11, 35, 64, 0.08);
+  --sricon-shadow-lg: 0 12px 32px rgba(11, 35, 64, 0.14);
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+dl,
+dd,
+ul,
+ol {
+  margin: 0;
+}
+
+ul[class],
+ol[class] {
+  padding: 0;
+  list-style: none;
+}
+
+img,
+picture,
+svg {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Base */
+body {
+  font-family: var(--sricon-font-body);
+  color: var(--sricon-color-dark-text);
+  background: var(--sricon-color-white);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--sricon-font-heading);
+  font-weight: 700;
+  color: var(--sricon-color-navy);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw + 1rem, 3.2rem);
+}
+
+h2 {
+  font-size: clamp(1.6rem, 2.5vw + 1rem, 2.4rem);
+}
+
+h3 {
+  font-size: 1.35rem;
+}
+
+h4 {
+  font-size: 1.1rem;
+}
+
+p {
+  color: var(--sricon-color-muted-text);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--sricon-color-safety-orange);
+  outline-offset: 2px;
+}
+
+/* Utilities */
+.container {
+  width: 100%;
+  max-width: var(--sricon-container-width);
+  margin-inline: auto;
+  padding-inline: var(--sricon-space-md);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.section {
+  padding-block: var(--sricon-space-xl);
+}
+
+.section--muted {
+  background: var(--sricon-color-light);
+}
+
+.section--dark {
+  background: var(--sricon-color-navy);
+  color: var(--sricon-color-white);
+}
+
+.section--dark h2,
+.section--dark h3,
+.section--dark p {
+  color: var(--sricon-color-white);
+}
+
+.section-head {
+  max-width: 640px;
+  margin-bottom: var(--sricon-space-lg);
+}
+
+.section-head--center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--sricon-font-heading);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sricon-color-safety-orange-dark);
+  margin-bottom: var(--sricon-space-xs);
+}
+
+.section--dark .eyebrow {
+  color: var(--sricon-color-safety-yellow);
+}

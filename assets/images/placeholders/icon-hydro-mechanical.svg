@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Hydro-mechanical icon">
+  <circle cx="24" cy="24" r="22" fill="#eef2f7"/>
+  <circle cx="24" cy="24" r="10" fill="none" stroke="#2e5e8c" stroke-width="3"/>
+  <g fill="#2e5e8c">
+    <rect x="22.5" y="4" width="3" height="8" rx="1.5"/>
+    <rect x="22.5" y="36" width="3" height="8" rx="1.5"/>
+    <rect x="4" y="22.5" width="8" height="3" rx="1.5"/>
+    <rect x="36" y="22.5" width="8" height="3" rx="1.5"/>
+    <rect x="9.5" y="9.5" width="3" height="8" rx="1.5" transform="rotate(45 11 13.5)"/>
+    <rect x="35.5" y="9.5" width="3" height="8" rx="1.5" transform="rotate(-45 37 13.5)"/>
+    <rect x="9.5" y="30.5" width="3" height="8" rx="1.5" transform="rotate(-45 11 34.5)"/>
+    <rect x="35.5" y="30.5" width="3" height="8" rx="1.5" transform="rotate(45 37 34.5)"/>
+  </g>
+  <circle cx="24" cy="24" r="3.5" fill="#f4831f"/>
+</svg>

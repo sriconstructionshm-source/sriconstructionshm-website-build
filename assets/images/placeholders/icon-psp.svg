@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Penstock / pipe support icon">
+  <circle cx="24" cy="24" r="22" fill="#fdeee1"/>
+  <path d="M8 32 L20 14 L40 14" fill="none" stroke="#f4831f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="8" cy="32" r="3.5" fill="#0b2340"/>
+  <circle cx="40" cy="14" r="3.5" fill="#0b2340"/>
+  <rect x="10" y="30" width="4" height="10" fill="#2e5e8c"/>
+  <rect x="24" y="24" width="4" height="16" fill="#2e5e8c"/>
+</svg>

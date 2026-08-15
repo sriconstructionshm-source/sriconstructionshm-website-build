@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sri Constructions monogram">
+  <polygon points="32,2 59,17 59,47 32,62 5,47 5,17" fill="#0b2340"/>
+  <polygon points="32,2 59,17 59,22 32,7 5,22 5,17" fill="#f4831f"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">SC</text>
+</svg>

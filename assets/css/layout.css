@@ -1,0 +1,209 @@
+/* =========================================================
+   Sri Constructions — Layout
+   Header/nav, footer, grid scaffolding. Mobile-first.
+   ========================================================= */
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--sricon-color-white);
+  border-bottom: 1px solid var(--sricon-color-border);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sricon-space-sm);
+  padding-block: var(--sricon-space-sm);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--sricon-font-heading);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--sricon-color-navy);
+  white-space: nowrap;
+}
+
+.logo img {
+  height: 40px;
+  width: auto;
+}
+
+.logo .logo-tag {
+  display: block;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sricon-color-safety-orange-dark);
+}
+
+.nav-toggle {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: 1px solid var(--sricon-color-border);
+  border-radius: var(--sricon-radius);
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: var(--sricon-color-navy);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.nav-toggle[aria-expanded="true"] span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.nav-toggle[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle[aria-expanded="true"] span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.primary-nav {
+  position: fixed;
+  inset: 65px 0 0 0;
+  background: var(--sricon-color-white);
+  border-top: 1px solid var(--sricon-color-border);
+  padding: var(--sricon-space-md);
+  overflow-y: auto;
+  transform: translateY(-8px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+}
+
+.primary-nav.is-open {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.primary-nav > ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sricon-space-xs);
+}
+
+.primary-nav a {
+  display: block;
+  padding: 0.7rem 0.25rem;
+  font-weight: 600;
+  color: var(--sricon-color-navy);
+  border-bottom: 1px solid var(--sricon-color-light-2);
+}
+
+.primary-nav .nav-cta {
+  margin-top: var(--sricon-space-xs);
+}
+
+.has-dropdown .dropdown {
+  display: flex;
+  flex-direction: column;
+  padding-left: var(--sricon-space-sm);
+}
+
+.has-dropdown .dropdown a {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--sricon-color-muted-text);
+  border-bottom: none;
+  padding-block: 0.45rem;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: var(--sricon-color-navy-dark);
+  color: var(--sricon-color-white);
+}
+
+.footer-inner {
+  display: grid;
+  gap: var(--sricon-space-lg);
+  padding-block: var(--sricon-space-xl) var(--sricon-space-lg);
+}
+
+.footer-inner h4 {
+  color: var(--sricon-color-white);
+  margin-bottom: var(--sricon-space-sm);
+}
+
+.footer-inner p,
+.footer-inner a {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.footer-inner ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer-inner a:hover {
+  color: var(--sricon-color-safety-yellow);
+}
+
+.footer-brand .logo {
+  color: var(--sricon-color-white);
+  margin-bottom: var(--sricon-space-xs);
+}
+
+.footer-brand p {
+  max-width: 320px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding-block: var(--sricon-space-sm);
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.6);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sricon-space-xs);
+  justify-content: space-between;
+}
+
+/* ---------- Grids ---------- */
+.grid {
+  display: grid;
+  gap: var(--sricon-space-md);
+}
+
+.grid--2 {
+  grid-template-columns: repeat(1, 1fr);
+}
+
+.grid--3 {
+  grid-template-columns: repeat(1, 1fr);
+}
+
+.grid--4 {
+  grid-template-columns: repeat(1, 1fr);
+}
+
+.split {
+  display: grid;
+  gap: var(--sricon-space-lg);
+  align-items: center;
+}
